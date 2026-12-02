@@ -12,15 +12,9 @@
  
  🔭 I’m currently working on **a ... uh next question?**
  
- 🌱 I’m currently learning **FrontEnd, C#**
-
-💬 Ask me about **anything [here](https://github.com/AmineBen203/AmineBen203/issues)**
+ 🌱 I’m currently student in master of **Artificial intelligence**
 
 ⚡ Fun fact **Gaming is good**
-
-## #30NitesOfCode:
-  [Check out my progress!](https://www.codedex.io/@amineben23/30-nites-of-code)  
-  ![@amineben23 #30NitesOfCode](https://www.codedex.io/api/petStatus?user=amineben23)
 
  </div>
 
